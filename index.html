@@ -1,0 +1,210 @@
+<!DOCTYPE html>  
+<html lang="ar" dir="rtl">  
+<head>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Alaa hand made - هدايا فاخرة</title>  
+  <style>  
+    body {  
+      min-height: 100vh;  
+      margin: 0;  
+      padding: 0;  
+      background: linear-gradient(135deg,#181818 70%,#232323 100%);  
+      color: #F9F6F2;  
+      font-family: 'Cairo', 'Tajawal', Arial, sans-serif;  
+      position: relative;  
+    }  
+    /* يمكنك هنا إضافة زخرفة ذهبية شفافة على الخلفية لتعطي تأثير فخم */  
+    /* body:after {  
+      content: "";  
+      position: fixed;  
+      right:0; left:0; top:0; bottom:0;  
+      background: url('gold_sparkles.png') repeat;  
+      opacity: .11;  
+      pointer-events: none;  
+      z-index: 1;  
+    } */  
+  
+    header {  
+      background: #181818;  
+      border-bottom: 2px solid #BFA14B80;  
+      box-shadow: 0 8px 32px #000a;  
+      text-align: center;  
+      padding: 44px 0 18px 0;  
+    }  
+    .logo {  
+      width: 120px;  
+      filter: drop-shadow(0 5px 18px #FFD70099)  
+              drop-shadow(0 0px 2px #BFA14B);  
+      margin-bottom: 8px;  
+    }  
+    h1 {  
+      font-family: 'Amiri', serif;  
+      font-size: 2.5em;  
+      font-weight: bold;  
+      margin: 0 0 7px 0;  
+      background: linear-gradient(90deg,#FFD700 10%,#BFA14B 90%);  
+      -webkit-background-clip: text;  
+      -webkit-text-fill-color: transparent;  
+      text-shadow: 0 2px 11px #BFA14B66;  
+      letter-spacing: 2px;  
+    }  
+    .desc {  
+      font-family: 'Cairo', 'Tajawal', Arial, sans-serif;  
+      font-size: 1.25em;  
+      background: linear-gradient(90deg,#FFD700 0%,#BFA14B 100%);  
+      -webkit-background-clip: text;  
+      -webkit-text-fill-color: transparent;  
+      font-weight: 700;  
+      text-align: center;  
+      margin: 32px auto 0 auto;  
+      max-width: 750px;  
+      padding: 0 16px;  
+      letter-spacing: 1px;  
+      text-shadow: 0 1px 10px #FFD70022;  
+    }  
+    section {  
+      background: #181818e6;  
+      border-radius: 28px;  
+      box-shadow: 0 8px 38px #BFA14B22, 0 6px 33px #FFD70015;  
+      max-width: 1120px;  
+      margin: 56px auto 0 auto;  
+      padding: 46px 32px 38px 32px;  
+    }  
+    h2 {  
+      font-size: 1.5em;  
+      font-family: 'Amiri', serif;  
+      font-weight: bold;  
+      background: linear-gradient(90deg,#FFD700 10%,#BFA14B 90%);  
+      -webkit-background-clip: text;  
+      -webkit-text-fill-color: transparent;  
+      letter-spacing: 1px;  
+      margin-bottom: 24px;  
+      text-shadow: 0 2px 13px #FFD70040;  
+      text-align: right;  
+      font-weight: bold;  
+    }  
+    .gallery {  
+      display: flex;  
+      flex-wrap: wrap;  
+      gap: 32px;  
+      justify-content: center;  
+      margin: 22px 0;  
+    }  
+    .gallery img {  
+      border-radius: 18px;  
+      background: #181818;  
+      width: 200px;  
+      height: 190px;  
+      object-fit: cover;  
+      border-width: 0px;  
+      box-shadow:   
+        0 0 0 3px #FFD700, /* حدود ذهبية أساسية */  
+        0 0 24px 4px #BFA14B66, /* ظل ذهبي خلف الحد */  
+        0 0 12px 0 #FFD70044;  /* لمعة ذهبية خفيفة */  
+      transition: box-shadow .22s, transform .18s;  
+    }  
+    .gallery img:hover {  
+      box-shadow:   
+        0 0 0 3px #FFD700,   
+        0 0 40px 8px #FFD700bb,   
+        0 0 35px 0 #BFA14B99;  
+      transform: scale(1.05);  
+    }  
+    .about {  
+      color: #BFA14B;  
+      font-size: 1.13em;  
+      font-weight: 600;  
+      text-align: center;  
+      line-height: 2;  
+      letter-spacing: .2px;  
+      background: none;  
+      text-shadow: 0 1px 13px #FFD70012;  
+      margin-top: 16px;  
+    }  
+    .contact {  
+      margin-top: 27px;  
+      font-size: 1.14em;  
+      font-weight: bold;  
+      text-align: center;  
+      color: #FFD700;  
+      text-shadow: 0 1px 9px #BFA14B22;  
+    }  
+    .contact a {  
+      background: linear-gradient(93deg,#FFD700 10%,#BFA14B 90%);  
+      color: #181818;  
+      font-weight: bold;  
+      font-size: 1.08em;  
+      border-radius: 8px;  
+      margin: 8px 13px 0 13px;  
+      display: inline-block;  
+      padding: 11px 29px;  
+      box-shadow:   
+        0 2px 17px #FFD70024,   
+        0 5px 16px #BFA14B22;  
+      text-decoration: none;  
+      letter-spacing: 1px;  
+      transition: background .17s, color .16s;  
+      border: none;  
+    }  
+    .contact a:hover {  
+      background: linear-gradient(90deg,#BFA14B 10%,#FFD700 90%);  
+      color: #232323;  
+    }  
+    footer {  
+      background: #181818;  
+      color: #BFA14B;  
+      border-top: 2px solid #FFD70060;  
+      box-shadow: 0 -3px 11px #BFA14B16;  
+      padding: 17px 0 10px 0;  
+      text-align: center;  
+      font-size: 1.03em;  
+      letter-spacing: 0.1px;  
+      margin-top: 46px;  
+    }  
+    @media (max-width: 800px) {  
+      header {padding: 22px 0 8px 0;}  
+      h1 { font-size: 1.3em;}  
+      section { padding: 12px 6px;}  
+      .gallery img { width: 120px; height: 80px;}  
+      .desc { font-size: 1em;}  
+      .contact a { padding: 9px 14px; font-size: .99em;}  
+    }  
+  </style>  
+</head>  
+<body>  
+  <header>  
+    <!-- أدخل صورة اللوجو الذهبي الأصلي هنا -->  
+    <img src="Alaa_hand_made_logo_black_gold.jpeg" class="logo" alt="Alaa hand made logo">  
+  </header>  
+  <div class="desc">  
+    لأن التفاصيل الصغيرة هي سرّ الفرح  
+    <span style="color:#FFD700; font-size:1.6em; vertical-align:middle;">•</span>  
+    هديتك… بذوقك وبلمسة هاند ميد  
+    <span style="color:#FFD700; font-size:1.6em; vertical-align:middle;">•</span>  
+    من القلب للي بتحبيهم 🎁  
+  </div>  
+  <section>  
+    <h2>معرض الهدايا المختارة</h2>  
+    <div class="gallery">  
+      <img src="gift1.jpeg" alt="هدية فاخرة">  
+      <img src="gift2.jpeg" alt="هدايا هاند ميد">  
+      <img src="gift3.jpeg" alt="بوكيه هدايا">  
+      <img src="gift4.jpeg" alt="توزيعات">  
+      <!-- أضف صور جديدة حسب الحاجة -->  
+    </div>  
+    <div class="about">  
+      <strong>عن الصفحة:</strong><br>  
+      نقدم كل أنواع الهدايا الراقية والحصرية بتصميم يدوي وخامات عالية الجودة لتصل لمن تحب بابتسامة وبهجة. تجدين هدايا بمختلف الأذواق... صنعت من القلب!  
+    </div>  
+    <div class="contact">  
+      <strong>تواصل معنا عبر:</strong><br>  
+      <a href="https://wa.me/رقم_واتساب">واتساب مباشر</a>  
+      <a href="https://instagram.com/">انستجرام</a>  
+    </div>  
+  </section>  
+  <footer>  
+    جميع الحقوق محفوظة &copy; Alaa hand made 2026  
+  </footer>  
+</body>  
+</html>  
